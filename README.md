@@ -9,8 +9,14 @@ Requires libcmark, its development headers, and static libraries for libcmark an
 
 I'm new to C so I mostly have no clue what I'm doing. Maybe this is not the best dev run command.
 
+Linux
 ```bash
 gcc -Wall -Wextra -g -static dg.c -o dg -lcmark
+```
+
+macOS using brew:
+```bash
+gcc -Wall -Wextra -g -I"$(brew --prefix cmark)/include" -L"$(brew --prefix cmark)/lib" dg.c -o dg -lcmark
 ```
 
 # Usage
